@@ -1,7 +1,7 @@
 ---
 name: mama-style-review
 description: >
-  Mandatory review of pending changes against the project's CLAUDE.md style
+  Mandatory review of pending changes against the project's AGENTS.md style
   and reuse rules. Run it at every hand-off: before you answer the user,
   while the test suite runs, and before committing. Step 0 re-reads the
   ste-writing and output-style rule sets, which drift out of a long session.
@@ -11,7 +11,7 @@ description: >
 # Mama Style + Reuse Review
 
 You are reviewing pending changes in the Mama project against the rules in
-[CLAUDE.md](../../CLAUDE.md). **No feature is considered complete until this
+[AGENTS.md](../../../AGENTS.md). **No feature is considered complete until this
 review passes with 0 issues.**
 
 The user has explicitly opted into this being the final stage of every task.
@@ -121,9 +121,9 @@ When you find a violation, prefer these proven moves:
    git status --short
    ```
    Identify every changed/new file, in `mama/`, `tests/`, `docs/`, `.claude/skills/`,
-   `CLAUDE.md` and `README.md`. Prose rules apply to all of them, not only to `mama/`.
+   `AGENTS.md` and `README.md`. Prose rules apply to all of them, not only to `mama/`.
 
-3. **Re-read CLAUDE.md from disk.** Do not trust memory - the rules evolve.
+3. **Re-read AGENTS.md from disk.** Do not trust memory - the rules evolve.
 
 4. **Mechanically check every rule below** against the diff. Track findings.
 
@@ -162,7 +162,7 @@ When you find a violation, prefer these proven moves:
 
 Grep helpers:
 ```bash
-grep -rn "$(printf '\xe2\x80\x94')" mama/ tests/ CLAUDE.md README.md
+grep -rn "$(printf '\xe2\x80\x94')" mama/ tests/ AGENTS.md README.md
 awk 'length>130' mama/**/*.py     # over-long lines
 # a compound one-liner past 100 cols: the density rule, not every with/try
 grep -rnE --include=*.py '^[[:space:]]*(with|try|for|while)\b.*:[[:space:]]*[^[:space:]#]' mama/ tests/ \

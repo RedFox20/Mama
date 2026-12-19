@@ -1,6 +1,6 @@
 ---
 name: ste-writing
-description: Write prose in ASD-STE100 Simplified Technical English - every text this project writes into a file or a terminal. Docstrings, code comments, console/warning/error strings, exception messages, commit messages, PR and issue text, README and the docs. Identifiers follow the word rules. Always on in this project, imported by CLAUDE.md and enforced by mama-style-review.
+description: Write prose in ASD-STE100 Simplified Technical English - every text this project writes into a file or a terminal. Docstrings, code comments, console/warning/error strings, exception messages, commit messages, PR and issue text, README and the docs. Identifiers follow the word rules. Always on in this project, imported by AGENTS.md and enforced by mama-style-review.
 ---
 
 # Prose style - ASD-STE100 Simplified Technical English
@@ -14,7 +14,7 @@ Applies to EVERY text this project writes into a file or a terminal:
 - docstrings and code comments
 - `console()` / `warning()` / `error()` strings, and exception messages
 - commit messages, PR and issue text
-- README, CLAUDE.md, the files under `docs/`, and a skill file like this one
+- README, AGENTS.md, the files under `docs/`, and a skill file like this one
 
 **A code comment is not a lower class of text.** It ships with the code, it outlives the change, and
 a future reader trusts it. Comments and docstrings get the same strict treatment as an error string.
@@ -51,7 +51,7 @@ sentence, paragraph and active-voice discipline, but keep enough vocabulary to r
 - No contractions. Use articles: a, an, the, this, these.
 
 **Punctuation**
-- No semicolons. Write two sentences. No em-dashes either, per the code style rules in CLAUDE.md.
+- No semicolons. Write two sentences. No em-dashes either, per the code style rules in AGENTS.md.
 
 **Structure**
 - One topic per paragraph, max six sentences.
