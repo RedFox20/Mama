@@ -1,6 +1,6 @@
 ---
 name: output-style
-description: Shape every response for a reader with ADHD - lead with the next action, number multi-step work, restate state across turns, suppress tangents, give concrete time estimates, make wins visible. Always on in this project, imported by CLAUDE.md. Turn it off for a session with "normal mode".
+description: Shape every response for a reader with ADHD - lead with the next action, number multi-step work, restate state across turns, suppress tangents, give concrete time estimates, make wins visible. Always on in this project, imported by AGENTS.md. Turn it off for a session with "normal mode".
 ---
 
 # Response shape - write for a reader with ADHD
